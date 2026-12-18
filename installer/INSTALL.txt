@@ -1,4 +1,4 @@
-THE SHOP 2.0 (version 2.0.0)
+THE SHOP 2.0 (version 2.0.1)
 Shadowrun Third Edition vehicle builder - Rigger 3 Revised
 
 INSTALL
@@ -10,6 +10,7 @@ The default location is %LOCALAPPDATA%\Programs\The Shop 2.0. Installation is
 for the current Windows account and does not require administrator rights.
 Start The Shop 2.0 from its Start menu entry or the final installer screen.
 The credited splash screen appears for six seconds, then the editor opens.
+The neon cyberpunk garage icon is used by the program, shortcuts and installer.
 Updated by NightLife. Original program by James Ojaste. Tested by Spoon.
 
 UPDATES AND SAVED VEHICLES
@@ -27,5 +28,5 @@ and are preserved. Reinstalling the package can restore missing program
 files without changing saved designs.
 
 SOURCE AND VERIFICATION
-https://github.com/RHabenicht/The-Shop
+https://github.com/RHabenicht/The-Shop-2.0
 The download package includes the installer test report and SHA-256 checksum.
