@@ -30,6 +30,12 @@ Rigger 3 Revised supplies the rules and prices. Rigger 2 source records are conv
 
 ## Source limits and player data
 
+### External website and data provenance
+
+Third-party vehicle builders, including Nullsheen, are comparison aids only; they are not authoritative data for The Shop. Do not import vehicles, variants, modifications, calculations, custom names or save formats merely because they appear on a website. Changes require confirmation from an identified published Shadowrun sourcebook or errata, including the edition, page and actual printed values. Nothing exclusive to Nullsheen belongs in the application or its catalogs. Website-specific data or uncertain source tags are excluded pending independent source verification.
+
+The 192-entry published-vehicle catalog remains the confirmed *Rigger 3 Revised* set. Do not overwrite its values using website comparisons. If independently verified vehicles from other official books are ever added, keep their source and edition explicit and their reference library separate from the existing R3 Revised catalog. Historical attribution in original-source documentation is not imported game data.
+
 The book requires final GM approval. Signature limits, secret engine reliability tests, unusual designs and campaign adjustments are recorded for that review. They do not prevent preparing a proposed vehicle sheet. Permanent engine Stress can be recorded after the GM resolves the secret test.
 
 A dash in a parts Street Index table remains unpriced on the street until a GM override is supplied. The printed list cost and physical equipment effects remain available. Unknown street prices are never zeroed.
