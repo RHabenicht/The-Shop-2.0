@@ -6,7 +6,7 @@ NightLife updated the program with permission from James Ojaste, who wrote the o
 
 ## Install on Windows
 
-Download **The Shop 2.0, version 2.0.0**, for 64-bit Windows 10 or 11 from [GitHub][installer] or [SourceForge][mirror]. Run `The-Shop-2.0-Setup-x64.exe`. If you prefer the [GitHub ZIP package][zip], extract it first. It includes the same installer along with instructions, the Windows test report and a SHA-256 checksum.
+Download the current **The Shop 2.0** installer for 64-bit Windows 10 or 11 from [GitHub Releases][installer]. Run `The-Shop-2.0-Setup-x64.exe`. The [GitHub ZIP package][zip] on the releases page contains the installer, instructions, the Windows test report and a SHA-256 checksum. [SourceForge][mirror] also hosts project downloads; check its displayed version before downloading because releases may appear there at a different time.
 
 Setup includes the .NET desktop runtime and installs The Shop 2.0 for your Windows account without administrator rights. Open the program from the Start menu. The workshop image and credits appear for six seconds before the editor opens. You can use it offline.
 
@@ -313,9 +313,9 @@ James Ojaste credited David Taylor with entering most of the original chassis an
 
 [Shop142s.zip][vb-source] contains the original source. Open `Shop.vbp` for the project, `Evaluate.bas` for the calculations or `FileOps.bas` for the save format and HTML export. [ShopWindows10.zip][vb-installer] contains the old VB6 installer, including `Shop6.exe`, the runtime and the *Rigger 2* data files. Both archives are preserved as supplied. The source archive contains no license file.
 
-[installer]: https://github.com/RHabenicht/The-Shop-2.0/releases/download/v2.0.0/The-Shop-2.0-Setup-x64.exe
-[mirror]: https://sourceforge.net/projects/the-shop-nightlife/files/v2.0.0/The-Shop-2.0-Setup-x64.exe/download
-[zip]: https://github.com/RHabenicht/The-Shop-2.0/releases/download/v2.0.0/The-Shop-2.0.0-Windows-x64-Installer.zip
+[installer]: https://github.com/RHabenicht/The-Shop-2.0/releases/latest/download/The-Shop-2.0-Setup-x64.exe
+[mirror]: https://sourceforge.net/projects/the-shop-nightlife/files/
+[zip]: https://github.com/RHabenicht/The-Shop-2.0/releases/latest
 [install-notes]: https://github.com/RHabenicht/The-Shop-2.0/blob/main/installer/INSTALL.txt
 [coverage]: https://github.com/RHabenicht/The-Shop-2.0/blob/main/docs/RIGGER_3_REVISED_COVERAGE.md
 [workflow]: https://github.com/RHabenicht/The-Shop-2.0/actions/workflows/windows.yml

@@ -6,7 +6,7 @@
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
     <RootNamespace>TheShop.Desktop</RootNamespace>
     <StartupObject>TheShop.Desktop.Program</StartupObject>
-    <Version>2.0.1</Version>
+    <Version>2.0.2</Version>
     <AssemblyTitle>The Shop 2.0</AssemblyTitle>
     <Product>The Shop 2.0</Product>
     <ApplicationIcon>Assets/TheShop.ico</ApplicationIcon>
