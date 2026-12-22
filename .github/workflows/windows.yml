@@ -51,7 +51,7 @@ jobs:
           $hash = (Get-FileHash installer-output/The-Shop-2.0-Setup-x64.exe -Algorithm SHA256).Hash.ToLowerInvariant()
           Set-Content installer-output/SHA256SUMS.txt "$hash  The-Shop-2.0-Setup-x64.exe" -Encoding ascii
       - name: Publish versioned installer download
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
         shell: pwsh
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
