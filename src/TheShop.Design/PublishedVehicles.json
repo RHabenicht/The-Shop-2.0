@@ -2682,7 +2682,7 @@
       "Autonav": "3",
       "Pilot": "—",
       "Sensor / Sonar": "0",
-      "Cargo (CF)": "4",
+      "Cargo (CF)": "42",
       "Load (kg)": "340",
       "Seating": "2 + 1b",
       "Entry": "2d",
@@ -3386,7 +3386,7 @@
     "Category": "Fixed-Wing Aircraft",
     "IsDrone": true,
     "Ratings": {
-      "Handling": "4",
+      "Handling": "3",
       "Speed": "40/200",
       "Acceleration": "35",
       "Body": "2",
@@ -4206,14 +4206,14 @@
       "Seating": "1",
       "Entry": "—",
       "Fuel": "EC (100 PF)",
-      "Economy": "0.75 km/L",
+      "Economy": "0.75 km/PF",
       "Setup / breakdown": "—",
       "Takeoff / landing": "STOL",
       "Street Index": "1",
       "Availability": "3 / 72 hours",
       "Cost (¥)": "46500"
     },
-    "Features": "Fuel is printed in PF, Economy in km/L. Both units are retained without an assumed conversion."
+    "Features": "Rigger 3 to Rigger 3 Revised Conversion Guide (2003), p. 181, corrects Economy to 0.75 km/PF."
   },
   {
     "Id": "moonlight-aerospace-avenger",
