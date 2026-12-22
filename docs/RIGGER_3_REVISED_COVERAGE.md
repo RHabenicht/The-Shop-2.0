@@ -48,6 +48,16 @@ Named equipment from pp. 90–101 supplies its printed price and weight automati
 
 The old medical-treatment record contains patient count but no revised clinic rating. The old drone-rack record contains storage space but no carried drone Body. Such incomplete records retain their original data and a conversion explanation. Revised components can be selected in the catalog once those actual specifications are known. Obsolete aggregate engine-budget checks and old price modifiers are discarded. Convertible tops retain their current revised p. 150 implementation. Homebrew or unknown options are removed from the active design. Arms, recoil, amplifiers and tires use the same current calculators as new designs; no copied pricing formula is retained in the importer. Source history never supplies executable rules or prices.
 
+## Sourcebook errata check — Rigger 3 to Rigger 3 Revised (2003)
+
+Three published-reference entries were corrected from the 10/01/2003 Rigger 3 to Rigger 3 Revised Conversion Guide, a printed-rule correction rather than a website-only addition:
+
+- Volkswagen Superkombi III pickup: 42 CF cargo (conversion guide p. 171; vehicle entry p. 172).
+- GM-Nissan Spotter: Handling 3 (conversion guide p. 176).
+- Artemis Industries Nightglider: Economy 0.75 km/PF (conversion guide p. 181). The previous note suggesting the source printed km/L has been removed.
+
+The changes affect reference sheets and search results, not the stock chassis data or saved-design format. Regression checks assert the corrected values.
+
 ## Verification before packaging
 
 Windows CI publishes the self-contained application and runs the full desktop regression executable. The rules audit independently checks the electronics tables at every rating and turret specifications across all supported variants, plus targeted arithmetic, prerequisites, factory equipment and mixed manufacture/retrofit tests. Every stock combination is calculated and round-tripped through JSON. Catalog quote sweeps check execution and consistency, not numerical correctness of every combination. Desktop tests include invalid grid edits, missing quote prerequisites, file overwrite/reopen, conversion and HTML output.

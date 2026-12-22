@@ -23,12 +23,12 @@ Public Module CatalogSourceChecks
         End Sub)
         Dim vehicleSamples = {
             "ford-americar|Speed|105", "ford-americar|Cost (¥)|20000",
-            "volkswagen-superkombi-iii|Load (kg)|150", "volkswagen-superkombi-iii-pickup|Cargo (CF)|4",
+            "volkswagen-superkombi-iii|Load (kg)|150", "volkswagen-superkombi-iii-pickup|Cargo (CF)|42",
             "mct-hachiman|Armor|5 (7)", "colorado-craft-cigarette-hydrofoil|Speed|75 (105)",
-            "artemis-industries-nightglider|Fuel|EC (100 PF)", "artemis-industries-nightglider|Economy|0.75 km/L",
+            "artemis-industries-nightglider|Fuel|EC (100 PF)", "artemis-industries-nightglider|Economy|0.75 km/PF",
             "mf-akihito-class-supercarrier|Cost (¥)|9000000000", "mf-akihito-class-supercarrier|Street Index|—",
             "uss-new-hampshire-class-attack-sub|Speed|50/35 (22/15)",
-            "gm-nissan-doberman|Cargo (CF)|2.5", "aeroquip-redball-express|Cost (¥)|85000"}
+            "gm-nissan-doberman|Cargo (CF)|2.5", "gm-nissan-spotter|Handling|3", "aeroquip-redball-express|Cost (¥)|85000"}
         For Each sample In vehicleSamples
             Dim fields = sample.Split("|"c)
             test("Printed vehicle value: " & fields(0) & " " & fields(1), Sub()
